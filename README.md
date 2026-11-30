@@ -4,11 +4,11 @@ Mobile-friendly Passive js console
 
 ## to use:
 --in html:
-'''
+"""
 <script type="module" src="./error-overlay.js"></script>
-'''
+"""
 
 --in is
-'''
+"""
 import "./error-overlay.js";
-'''
+"""
