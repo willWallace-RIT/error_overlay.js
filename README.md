@@ -1,6 +1,7 @@
 # error_overlay.js
 
 Mobile-friendly Passive js console
+allowing console viewing on mobile browser platforms
 
 ## to use:
 --in html:
