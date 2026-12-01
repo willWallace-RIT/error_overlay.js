@@ -7,13 +7,13 @@ allowing console viewing on mobile browser platforms
 --in html:
 
 ```
-<script type="module" src="./error-overlay.js"></script>
+<script type="module" src="./error_overlay.js"></script>
 ```
 
 --in js
 
 ```
-import "./error-overlay.js";
+import "./error_overlay.js";
 ```
 
 
@@ -21,15 +21,15 @@ import "./error-overlay.js";
 
 normie:
 ```
-python3 mobile_console_proxy.py --target http://127.0.0.1:8000 --overlay-file ./error_overlay.js
+python3 console_proxy.py --target http://127.0.0.1:8000 --overlay-file ./error_overlay.js
 ```
 
 inlinining:
 ```
-python3 mobile_console_proxy.py --target http://127.0.0.1:8000 --overlay-file ./error_overlay.js --inline
+python3 console_proxy.py --target http://127.0.0.1:8000 --overlay-file ./error_overlay.js --inline
 ```
 
 custom_branching:
 ```
-python3 mobile_console_proxy.py --target http://127.0.0.1:8000 --overlay-url https://raw.githubusercontent.com/willWallace-RIT/error_overlay.js/master/dist/error_overlay.min.js
+python3 console_proxy.py --target http://127.0.0.1:8000 --overlay-url https://raw.githubusercontent.com/willWallace-RIT/error_overlay.js/master/dist/error_overlay.min.js
 ```
